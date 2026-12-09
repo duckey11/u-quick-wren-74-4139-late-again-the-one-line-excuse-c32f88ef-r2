@@ -11,7 +11,7 @@ import os
 
 ENTRY = (
     "Sorry I'm late, Dave the barista finally listened, remade my latte "
-    "three times, then asked why I always order the sad one, so I stayed."
+    "three times, then asked why I always order the pathetic one, so I stayed."
 )
 
 
